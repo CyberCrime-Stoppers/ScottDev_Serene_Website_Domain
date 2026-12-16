@@ -5,11 +5,11 @@ Scott Dev — SereneForge website &amp; domain portfolio: what the sereneforge.o
  ### Getting to know whats Coming next for the Future.
 
  ## Serene Repositories Sub-Directories.
- #### Main Page
+ > Main Page
  - SereneRepo .ORG > (https://www.serenerepo.com/)
  
- > Looking for Repositories:
- > Here is the link to repositories for the Future of Serene-OS, in a clean categorized list.
+ > Looking for Pacific Repository?
+ > Here is the link to all the repositories for the Future of Serene-Operating0-System(s), in a clean categorized list.
  - Serene Operating System(s). > (https://www.serenerepo.com/repos/explore/sereneos-repos/s-os/index.html)
  - Serene App Store > (https://www.serenerepo.com/repos/explore/sereneos-repos/s-as/index.html)
  - Serene Control Panel > (https://www.serenerepo.com/repos/explore/sereneos-repos/s-cp/index.html)
@@ -19,5 +19,17 @@ Scott Dev — SereneForge website &amp; domain portfolio: what the sereneforge.o
  - Serene Disk Manager > (https://www.serenerepo.com/repos/explore/sereneos-repos/s-dm/index.html)
  - Serene Store > (https://www.serenerepo.com/repos/explore/sereneos-repos/s-sync/index.html)
 
-## Serene Forge Code View (Main Page) Sub-Directories.
+## SereneForge [What its all about & Code View.] 
+ > Main Page
  - sereneforge .ORG > (https://www.sereneforge.org) 
+ 
+ > Looking for Pacific Blog Post.
+ > Here are the links to all the Blogs by Scott Dev. On Opinions.
+
+
+ > Scott Inventions & Creations.
+ > Scott Created things like Minecraft world, Smart Home Design, Networking Setup, Hardware. and more. Look what Scott Dev, had created over decades of hard work.
+ - Minecraft world name -CyberTown. https://www.sereneforge.org/blogs/sandbox/minecraft/index.html
+ - Smart Home Setup -Green-Automation > https://www.sereneforge.org/blogs/smart-of-things/green-automation > Home-Automation - https://wwww.sereneforge.org/blogs/smart-of-things/home-automation
+ - Advanced Server / Networking Setup > https://www.sereneforg.org/blogs/networking/index.html
+ - My Operation System Blogs, The things I've enjoyed building and why. > https://www.sereneforge.org/blogs/linux-distributions/index.html
